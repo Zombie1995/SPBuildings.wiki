@@ -17,8 +17,8 @@
 
 ## Документация
 
+[Дома.csv](https://github.com/Zombie1995/SPBuildings/files/8773219/Doma.csv)
 
-[Дома.csv](https://github.com/Zombie1995/SPBuildings/files/8773209/default.csv)
+[Здания и объекты СПБ.csv](https://github.com/Zombie1995/SPBuildings/files/8773222/Zdaniya.csv)
 
-[Здания и объекты СПБ.csv](https://github.com/Zombie1995/SPBuildings/files/8773213/default.csv)
 
